@@ -1,0 +1,51 @@
+# Eclipse IDE
+.classpath
+.project
+.settings/
+*.launch
+.buildpath
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Build directories
+bin/
+target/
+build/
+dist/
+
+# IDE specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+dependency-reduced-pom.xml
+
+# Gradle
+.gradle/
+gradle-app.setting
+gradlew
+gradlew.bat
+gradle/
+
+# Output
+out/
+*.out
